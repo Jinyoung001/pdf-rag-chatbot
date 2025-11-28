@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Vector Database
+chroma_db/
+
+# Pickle files (e.g. BM25 retriever)
+*.pkl
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Data files (optional, uncomment if you want to ignore them)
+*.pdf
+data/
